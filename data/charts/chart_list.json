@@ -2452,5 +2452,105 @@
         "update_date": "2026-09-14",
         "dlc": "Hatsune Miku 2",
         "free_dlc": false
+    },
+    "DLCUbe06": {
+        "title": "PSYCHO",
+        "artist": "",
+        "art": "../../data/album_arts/DLCUbe06_1796348832797-f531b75f-1241-4f55-85fb-355542281a46.webp",
+        "chart": {
+            "easy": "../../data/charts/bin/PSYCHO-1796348832797-f531b75f-1241-4f55-85fb-355542281a46_DLCUbe06_Easy.bin",
+            "medium": "../../data/charts/bin/PSYCHO-1796348832797-f531b75f-1241-4f55-85fb-355542281a46_DLCUbe06_Medium.bin",
+            "hard": "../../data/charts/bin/PSYCHO-1796348832797-f531b75f-1241-4f55-85fb-355542281a46_DLCUbe06_Hard.bin",
+            "impossible": "../../data/charts/bin/PSYCHO-1796348832797-f531b75f-1241-4f55-85fb-355542281a46_DLCUbe06_Impossible.bin"
+        },
+        "intensity": [
+            5,
+            13,
+            19,
+            27
+        ],
+        "update_date": "2026-12-03",
+        "dlc": "",
+        "free_dlc": false
+    },
+    "DLCUbe01": {
+        "title": "I I I",
+        "artist": "",
+        "art": "../../data/album_arts/DLCUbe01_1796349427900-090f427b-65d0-4d65-ab04-1493383025c1.webp",
+        "chart": {
+            "easy": "../../data/charts/bin/I I I-1796349427900-090f427b-65d0-4d65-ab04-1493383025c1_DLCUbe01_Easy.bin",
+            "medium": "../../data/charts/bin/I I I-1796349427900-090f427b-65d0-4d65-ab04-1493383025c1_DLCUbe01_Medium.bin",
+            "hard": "../../data/charts/bin/I I I-1796349427900-090f427b-65d0-4d65-ab04-1493383025c1_DLCUbe01_Hard.bin",
+            "impossible": "../../data/charts/bin/I I I-1796349427900-090f427b-65d0-4d65-ab04-1493383025c1_DLCUbe01_Impossible.bin"
+        },
+        "intensity": [
+            4,
+            10,
+            17,
+            25
+        ],
+        "update_date": "2026-12-03",
+        "dlc": "Hololive 2",
+        "free_dlc": false
+    },
+    "DLCUbe03": {
+        "title": "もぐもぐYUMMY！",
+        "artist": "",
+        "art": "../../data/album_arts/DLCUbe03_1796349875397-07d0e0c8-199f-4f15-a9df-1fd2dd163ca8.webp",
+        "chart": {
+            "easy": "../../data/charts/bin/もぐもぐYUMMY!-1796349875397-07d0e0c8-199f-4f15-a9df-1fd2dd163ca8_DLCUbe03_Easy.bin",
+            "medium": "../../data/charts/bin/もぐもぐYUMMY!-1796349875397-07d0e0c8-199f-4f15-a9df-1fd2dd163ca8_DLCUbe03_Medium.bin",
+            "hard": "../../data/charts/bin/もぐもぐYUMMY!-1796349875397-07d0e0c8-199f-4f15-a9df-1fd2dd163ca8_DLCUbe03_Hard.bin",
+            "impossible": "../../data/charts/bin/もぐもぐYUMMY!-1796349875397-07d0e0c8-199f-4f15-a9df-1fd2dd163ca8_DLCUbe03_Impossible.bin"
+        },
+        "intensity": [
+            4,
+            9,
+            14,
+            22
+        ],
+        "update_date": "2026-12-03",
+        "dlc": "Hololive 2",
+        "free_dlc": false
+    },
+    "DLCUbe04": {
+        "title": "The Grim Reaper is a Live-Streamer",
+        "artist": "",
+        "art": "../../data/album_arts/DLCUbe04_1796350260288-95d88f69-c9d8-44bd-93be-0807a62a76aa.webp",
+        "chart": {
+            "easy": "../../data/charts/bin/The Grim Reaper is a Live-Streamer-1796350260288-95d88f69-c9d8-44bd-93be-0807a62a76aa_DLCUbe04_Easy.bin",
+            "medium": "../../data/charts/bin/The Grim Reaper is a Live-Streamer-1796350260288-95d88f69-c9d8-44bd-93be-0807a62a76aa_DLCUbe04_Medium.bin",
+            "hard": "../../data/charts/bin/The Grim Reaper is a Live-Streamer-1796350260288-95d88f69-c9d8-44bd-93be-0807a62a76aa_DLCUbe04_Hard.bin",
+            "impossible": "../../data/charts/bin/The Grim Reaper is a Live-Streamer-1796350260288-95d88f69-c9d8-44bd-93be-0807a62a76aa_DLCUbe04_Impossible.bin"
+        },
+        "intensity": [
+            5,
+            11,
+            20,
+            26
+        ],
+        "update_date": "2026-12-03",
+        "dlc": "Hololive 2",
+        "free_dlc": false
+    },
+    "DLCUbe05": {
+        "title": "POP-TALK",
+        "artist": "",
+        "art": "../../data/album_arts/DLCUbe05_1796350714880-5ddbfc42-9c0e-4eb1-bb09-3a42b39dda7a.webp",
+        "chart": {
+            "easy": "../../data/charts/bin/POP-TALK-1796350714880-5ddbfc42-9c0e-4eb1-bb09-3a42b39dda7a_DLCUbe05_Easy.bin",
+            "medium": "../../data/charts/bin/POP-TALK-1796350714880-5ddbfc42-9c0e-4eb1-bb09-3a42b39dda7a_DLCUbe05_Medium.bin",
+            "hard": "../../data/charts/bin/POP-TALK-1796350714880-5ddbfc42-9c0e-4eb1-bb09-3a42b39dda7a_DLCUbe05_Hard.bin",
+            "impossible": "../../data/charts/bin/POP-TALK-1796350714880-5ddbfc42-9c0e-4eb1-bb09-3a42b39dda7a_DLCUbe05_Impossible.bin"
+        },
+        "intensity": [
+            6,
+            12,
+            17,
+            23
+        ],
+        "update_date": "2026-12-03",
+        "dlc": "Hololive 2",
+        "free_dlc": false
     }
 }
