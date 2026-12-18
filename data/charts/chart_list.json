@@ -2552,5 +2552,25 @@
         "update_date": "2026-12-03",
         "dlc": "Hololive 2",
         "free_dlc": false
+    },
+    "DLCOG19": {
+        "title": "Six Feet Thunder",
+        "artist": "",
+        "art": "../../data/album_arts/DLCOG19_1797552086476-42ddcaf6-15f4-40e9-9226-7c115166fbd6.webp",
+        "chart": {
+            "easy": "../../data/charts/bin/Six Feet Thunder-1797552086476-42ddcaf6-15f4-40e9-9226-7c115166fbd6_DLCOG19_Easy.bin",
+            "medium": "../../data/charts/bin/Six Feet Thunder-1797552086476-42ddcaf6-15f4-40e9-9226-7c115166fbd6_DLCOG19_Medium.bin",
+            "hard": "../../data/charts/bin/Six Feet Thunder-1797552086476-42ddcaf6-15f4-40e9-9226-7c115166fbd6_DLCOG19_Hard.bin",
+            "impossible": "../../data/charts/bin/Six Feet Thunder-1797552086476-42ddcaf6-15f4-40e9-9226-7c115166fbd6_DLCOG19_Impossible.bin"
+        },
+        "intensity": [
+            8,
+            14,
+            19,
+            26
+        ],
+        "update_date": "2026-12-17",
+        "dlc": "",
+        "free_dlc": false
     }
 }
